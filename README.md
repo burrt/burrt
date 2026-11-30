@@ -2,30 +2,13 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.1**  
-<sub>George Long translation · 2026-11-29 · <a href="philosophy/readings/reading-040.md" aria-label="Previous reading">←</a> Reading 41 of 437</sub>
+**Marcus Aurelius — Meditations IV.2**  
+<sub>George Long translation · 2026-11-30 · <a href="philosophy/readings/reading-041.md" aria-label="Previous reading">←</a> Reading 42 of 437</sub>
 
-> That which rules within, when it is according to nature, is so affected
-> with respect to the events which happened, that it always easily adapts
-> itself to that which is possible and is presented to it\. For it requires
-> no definite material, but it moves towards its purpose,\[A\] under certain
-> conditions, however; and it makes a material for itself out of that
-> which opposes it, as fire lays hold of what falls into it, by which a
-> small light would have been extinguished; but when the fire is strong,
-> it soon appropriates to itself the matter which is heaped on it, and
-> consumes it, and rises higher by means of this very material\.
+> 2\. Let no act be done without a purpose, nor otherwise than according to
+> the perfect principles of art\.
 > 
 
-
-<details>
-<summary>Translator notes</summary>
-
-> &#32;&#32;&#32;&#32;\[A\] \[Greek: pros tha hêgoumena\] literally "towards that which
-> &#32;&#32;&#32;&#32;leads\." The exact translation is doubtful\. See Gataker's note\.
-> 
-
-
-</details>
 
 <sub><a href="https://www.gutenberg.org/ebooks/15877">Source edition</a> · <a href="philosophy/README.md#readings">Reading archive</a></sub>
 
