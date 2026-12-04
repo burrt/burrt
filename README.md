@@ -2,35 +2,16 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.4**  
-<sub>George Long translation · 2026-12-03 · <a href="philosophy/readings/reading-043.md" aria-label="Previous reading">←</a> Reading 44 of 437</sub>
+**Marcus Aurelius — Meditations IV.5**  
+<sub>George Long translation · 2026-12-04 · <a href="philosophy/readings/reading-044.md" aria-label="Previous reading">←</a> Reading 45 of 437</sub>
 
-> 4\. If our intellectual part is common, the reason also, in respect of
-> which we are rational beings, is common: if this is so, common also is
-> the reason which commands us what to do, and what not to do; if this is
-> so, there is a common law also; if this is so, we are fellow\-citizens;
-> if this is so, we are members of some political community; if this is
-> so, the world is in a manner a state\.\[A\] For of what other common
-> political community will any one say that the whole human race are
-> members? And from thence, from this common political community, comes
-> also our very intellectual faculty and reasoning faculty and our
-> capacity for law; or whence do they come? For as my earthly part is a
-> portion given to me from certain earth, and that which is watery from
-> another element, and that which is hot and fiery from some peculiar
-> source \(for nothing comes out of that which is nothing, as nothing also
-> returns to non\-existence\), so also the intellectual part comes from some
-> source\.
+> 5\. Death is such as generation is, a mystery of nature; composition out
+> of the same elements, and a decomposition into the same; and altogether
+> not a thing of which any man should be ashamed, for it is not contrary
+> to \[the nature of\] a reasonable animal, and not contrary to the reason
+> of our constitution\.
 > 
 
-
-<details>
-<summary>Translator notes</summary>
-
-> &#32;&#32;&#32;&#32;\[A\] Compare Cicero De Legibus, i\. 7\.
-> 
-
-
-</details>
 
 <sub><a href="https://www.gutenberg.org/ebooks/15877">Source edition</a> · <a href="philosophy/README.md#readings">Reading archive</a></sub>
 
