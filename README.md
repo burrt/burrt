@@ -2,14 +2,12 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.6**  
-<sub>George Long translation · 2026-12-05 · <a href="philosophy/readings/reading-045.md" aria-label="Previous reading">←</a> Reading 46 of 437</sub>
+**Marcus Aurelius — Meditations IV.7**  
+<sub>George Long translation · 2026-12-06 · <a href="philosophy/readings/reading-046.md" aria-label="Previous reading">←</a> Reading 47 of 437</sub>
 
-> 6\. It is natural that these things should be done by such persons, it is
-> a matter of necessity; and if a man will not have it so, he will not
-> allow the fig\-tree to have juice\. But by all means bear this in mind,
-> that within a very short time both thou and he will be dead; and soon
-> not even your names will be left behind\.
+> 7\. Take away thy opinion, and then there is taken away the complaint, "I
+> have been harmed\." Take away the complaint, "I have been harmed," and
+> the harm is taken away\.
 > 
 
 
