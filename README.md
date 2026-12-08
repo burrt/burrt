@@ -2,12 +2,11 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.7**  
-<sub>George Long translation · 2026-12-06 · <a href="philosophy/readings/reading-046.md" aria-label="Previous reading">←</a> Reading 47 of 437</sub>
+**Marcus Aurelius — Meditations IV.8**  
+<sub>George Long translation · 2026-12-08 · <a href="philosophy/readings/reading-047.md" aria-label="Previous reading">←</a> Reading 48 of 437</sub>
 
-> 7\. Take away thy opinion, and then there is taken away the complaint, "I
-> have been harmed\." Take away the complaint, "I have been harmed," and
-> the harm is taken away\.
+> 8\. That which does not make a man worse than he was, also does not make
+> his life worse, nor does it harm him either from without or from within\.
 > 
 
 
