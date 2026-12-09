@@ -2,11 +2,19 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.8**  
-<sub>George Long translation · 2026-12-08 · <a href="philosophy/readings/reading-047.md" aria-label="Previous reading">←</a> Reading 48 of 437</sub>
+**Marcus Aurelius — Meditations IV.9–10**  
+<sub>George Long translation · 2026-12-09 · <a href="philosophy/readings/reading-048.md" aria-label="Previous reading">←</a> Reading 49 of 437</sub>
 
-> 8\. That which does not make a man worse than he was, also does not make
-> his life worse, nor does it harm him either from without or from within\.
+> 9\. The nature of that which is \[universally\] useful has been compelled
+> to do this\.
+> 
+> 10\. Consider that everything which happens, happens justly, and if thou
+> observest carefully, thou wilt find it to be so\. I do not say only with
+> respect to the continuity of the series of things, but with respect to
+> what is just, and as if it were done by one who assigns to each thing
+> its value\. Observe then as thou hast begun; and whatever thou doest, do
+> it in conjunction with this, the being good, and in the sense in which a
+> man is properly understood to be good\. Keep to this in every action\.
 > 
 
 
