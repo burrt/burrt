@@ -2,16 +2,11 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.12**  
-<sub>George Long translation · 2026-12-11 · <a href="philosophy/readings/reading-050.md" aria-label="Previous reading">←</a> Reading 51 of 437</sub>
+**Marcus Aurelius — Meditations IV.13**  
+<sub>George Long translation · 2026-12-12 · <a href="philosophy/readings/reading-051.md" aria-label="Previous reading">←</a> Reading 52 of 437</sub>
 
-> 12\. A man should always have these two rules in readiness; the one to do
-> only whatever the reason of the ruling and legislating faculty may
-> suggest for the use of men; the other, to change thy opinion, if there
-> is any one at hand who sets thee right and moves thee from any opinion\.
-> But this change of opinion must proceed only from a certain persuasion,
-> as of what is just or of common advantage, and the like, not because it
-> appears pleasant or brings reputation\.
+> 13\. Hast thou reason? I have\.\-\-Why then dost not thou use it? For if
+> this does its own work, what else dost thou wish?
 > 
 
 
