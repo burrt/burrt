@@ -2,11 +2,15 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.13**  
-<sub>George Long translation · 2026-12-12 · <a href="philosophy/readings/reading-051.md" aria-label="Previous reading">←</a> Reading 52 of 437</sub>
+**Marcus Aurelius — Meditations IV.14–15**  
+<sub>George Long translation · 2026-12-13 · <a href="philosophy/readings/reading-052.md" aria-label="Previous reading">←</a> Reading 53 of 437</sub>
 
-> 13\. Hast thou reason? I have\.\-\-Why then dost not thou use it? For if
-> this does its own work, what else dost thou wish?
+> 14\. Thou hast existed as a part\. Thou shalt disappear in that which
+> produced thee; but rather thou shalt be received back into its seminal
+> principle by transmutation\.
+> 
+> 15\. Many grains of frankincense on the same altar: one falls before,
+> another falls after; but it makes no difference\.
 > 
 
 
