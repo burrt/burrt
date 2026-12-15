@@ -2,15 +2,12 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.14–15**  
-<sub>George Long translation · 2026-12-13 · <a href="philosophy/readings/reading-052.md" aria-label="Previous reading">←</a> Reading 53 of 437</sub>
+**Marcus Aurelius — Meditations IV.16**  
+<sub>George Long translation · 2026-12-15 · <a href="philosophy/readings/reading-053.md" aria-label="Previous reading">←</a> Reading 54 of 437</sub>
 
-> 14\. Thou hast existed as a part\. Thou shalt disappear in that which
-> produced thee; but rather thou shalt be received back into its seminal
-> principle by transmutation\.
-> 
-> 15\. Many grains of frankincense on the same altar: one falls before,
-> another falls after; but it makes no difference\.
+> 16\. Within ten days thou wilt seem a god to those to whom thou art now a
+> beast and an ape, if thou wilt return to thy principles and the worship
+> of reason\.
 > 
 
 
