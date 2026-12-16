@@ -2,12 +2,11 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.16**  
-<sub>George Long translation · 2026-12-15 · <a href="philosophy/readings/reading-053.md" aria-label="Previous reading">←</a> Reading 54 of 437</sub>
+**Marcus Aurelius — Meditations IV.17**  
+<sub>George Long translation · 2026-12-16 · <a href="philosophy/readings/reading-054.md" aria-label="Previous reading">←</a> Reading 55 of 437</sub>
 
-> 16\. Within ten days thou wilt seem a god to those to whom thou art now a
-> beast and an ape, if thou wilt return to thy principles and the worship
-> of reason\.
+> 17\. Do not act as if thou wert going to live ten thousand years\. Death
+> hangs over thee\. While thou livest, while it is in thy power, be good\.
 > 
 
 
