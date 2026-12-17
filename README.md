@@ -2,11 +2,14 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.17**  
-<sub>George Long translation · 2026-12-16 · <a href="philosophy/readings/reading-054.md" aria-label="Previous reading">←</a> Reading 55 of 437</sub>
+**Marcus Aurelius — Meditations IV.18**  
+<sub>George Long translation · 2026-12-17 · <a href="philosophy/readings/reading-055.md" aria-label="Previous reading">←</a> Reading 56 of 437</sub>
 
-> 17\. Do not act as if thou wert going to live ten thousand years\. Death
-> hangs over thee\. While thou livest, while it is in thy power, be good\.
+> 18\. How much trouble he avoids who does not look to see what his
+> neighbor says or does or thinks, but only to what he does himself, that
+> it may be just and pure; or, as Agathon\+ says, look not round at the
+> depraved morals of others, but run straight along the line without
+> deviating from it\.
 > 
 
 
