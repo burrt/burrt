@@ -2,14 +2,19 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.18**  
-<sub>George Long translation · 2026-12-17 · <a href="philosophy/readings/reading-055.md" aria-label="Previous reading">←</a> Reading 56 of 437</sub>
+**Marcus Aurelius — Meditations IV.19**  
+<sub>George Long translation · 2026-12-18 · <a href="philosophy/readings/reading-056.md" aria-label="Previous reading">←</a> Reading 57 of 437</sub>
 
-> 18\. How much trouble he avoids who does not look to see what his
-> neighbor says or does or thinks, but only to what he does himself, that
-> it may be just and pure; or, as Agathon\+ says, look not round at the
-> depraved morals of others, but run straight along the line without
-> deviating from it\.
+> 19\. He who has a vehement desire for posthumous fame does not consider
+> that every one of those who remember him will himself also die very
+> soon; then again also they who have succeeded them, until the whole
+> remembrance shall have been extinguished as it is transmitted through
+> men who foolishly admire and perish\. But suppose that those who will
+> remember are even immortal, and that the remembrance will be immortal,
+> what then is this to thee? And I say not what is it to the dead, but
+> what is it to the living? What is praise, except \+ indeed so far as it
+> has \+ a certain utility? For thou now rejectest unseasonably the gift
+> of nature, clinging to something else \.\.\. \+\.
 > 
 
 
