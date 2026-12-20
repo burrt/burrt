@@ -2,21 +2,29 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.20**  
-<sub>George Long translation · 2026-12-19 · <a href="philosophy/readings/reading-057.md" aria-label="Previous reading">←</a> Reading 58 of 437</sub>
+**Marcus Aurelius — Meditations IV.21**  
+<sub>George Long translation · 2026-12-20 · <a href="philosophy/readings/reading-058.md" aria-label="Previous reading">←</a> Reading 59 of 437</sub>
 
-> 20\. Everything which is in any way beautiful is beautiful in itself, and
-> terminates in itself, not having praise as part of itself\. Neither worse
-> then nor better is a thing made by being praised\. I affirm this also of
-> the things which are called beautiful by the vulgar, for example,
-> material things and works of art\. That which is really beautiful has no
-> need of anything; not more than law, not more than truth, not more than
-> benevolence or modesty\. Which of these things is beautiful because it
-> is praised, or spoiled by being blamed? Is such a thing as an emerald
-> made worse than it was, if it is not praised? or gold, ivory, purple, a
-> lyre, a little knife, a flower, a shrub?
+> 21\. If souls continue to exist, how does the air contain them from
+> eternity?\-\-But how does the earth contain the bodies of those who have
+> been buried from time so remote? For as here the mutation of these
+> bodies after a certain continuance, whatever it may be, and their
+> dissolution, make room for other dead bodies, so the souls which are
+> removed into the air after subsisting for some time are transmuted and
+> diffused, and assume a fiery nature by being received into the seminal
+> intelligence of the universe, and in this way make room for the fresh
+> souls which come to dwell there\. And this is the answer which a man
+> might give on the hypothesis of souls continuing to exist\. But we must
+> not only think of the number of bodies which are thus buried, but also
+> of the number of animals which are daily eaten by us and the other
+> animals\. For what a number is consumed, and thus in a manner buried in
+> the bodies of those who feed on them\! And nevertheless this earth
+> receives them by reason of the changes \[of these bodies\] into blood, and
+> the transformations into the aerial or the fiery element\.
 > 
-> \[Illustration: INTERIOR OF THE PARTHENON\]
+> What is the investigation into the truth in this matter? The division
+> into that which is material and that which is the cause of form \[the
+> formal\], \(vii\. 29\.\)
 > 
 
 
