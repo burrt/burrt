@@ -2,12 +2,15 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.22**  
-<sub>George Long translation · 2026-12-21 · <a href="philosophy/readings/reading-059.md" aria-label="Previous reading">←</a> Reading 60 of 437</sub>
+**Marcus Aurelius — Meditations IV.23**  
+<sub>George Long translation · 2026-12-22 · <a href="philosophy/readings/reading-060.md" aria-label="Previous reading">←</a> Reading 61 of 437</sub>
 
-> 22\. Do not be whirled about, but in every movement have respect to
-> justice, and on the occasion of every impression maintain the faculty of
-> comprehension \[or understanding\]\.
+> 23\. Everything harmonizes with me, which is harmonious to thee, O
+> Universe\. Nothing for me is too early nor too late, which is in due time
+> for thee\. Everything is fruit to me which thy seasons bring, O Nature:
+> from thee are all things, in thee are all things, to thee all things
+> return\. The poet says, Dear city of Cecrops; and wilt not thou say, Dear
+> city of Zeus?
 > 
 
 
