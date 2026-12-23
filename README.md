@@ -2,15 +2,20 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.23**  
-<sub>George Long translation · 2026-12-22 · <a href="philosophy/readings/reading-060.md" aria-label="Previous reading">←</a> Reading 61 of 437</sub>
+**Marcus Aurelius — Meditations IV.24**  
+<sub>George Long translation · 2026-12-23 · <a href="philosophy/readings/reading-061.md" aria-label="Previous reading">←</a> Reading 62 of 437</sub>
 
-> 23\. Everything harmonizes with me, which is harmonious to thee, O
-> Universe\. Nothing for me is too early nor too late, which is in due time
-> for thee\. Everything is fruit to me which thy seasons bring, O Nature:
-> from thee are all things, in thee are all things, to thee all things
-> return\. The poet says, Dear city of Cecrops; and wilt not thou say, Dear
-> city of Zeus?
+> 24\. Occupy thyself with few things, says the philosopher, if thou
+> wouldst be tranquil\.\-\-But consider if it would not be better to say, Do
+> what is necessary, and whatever the reason of the animal which is
+> naturally social requires, and as it requires\. For this brings not only
+> the tranquillity which comes from doing well, but also that which comes
+> from doing few things\. For the greatest part of what we say and do being
+> unnecessary, if a man takes this away, he will have more leisure and
+> less uneasiness\. Accordingly, on every occasion a man should ask
+> himself, Is this one of the unnecessary things? Now a man should take
+> away not only unnecessary acts, but also unnecessary thoughts, for thus
+> superfluous acts will not follow after\.
 > 
 
 
