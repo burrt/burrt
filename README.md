@@ -2,22 +2,26 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.25–26**  
-<sub>George Long translation · 2026-12-24 · <a href="philosophy/readings/reading-062.md" aria-label="Previous reading">←</a> Reading 63 of 437</sub>
+**Marcus Aurelius — Meditations IV.27**  
+<sub>George Long translation · 2026-12-25 · <a href="philosophy/readings/reading-063.md" aria-label="Previous reading">←</a> Reading 64 of 437</sub>
 
-> 25\. Try how the life of the good man suits thee, the life of him who is
-> satisfied with his portion out of the whole, and satisfied with his own
-> just acts and benevolent disposition\.
-> 
-> 26\. Hast thou seen those things? Look also at these\. Do not disturb
-> thyself\. Make thyself all simplicity\. Does any one do wrong? It is to
-> himself that he does the wrong\. Has anything happened to thee? Well; out
-> of the universe from the beginning everything which happens has been
-> apportioned and spun out to thee\. In a word, thy life is short\. Thou
-> must turn to profit the present by the aid of reason and justice\. Be
-> sober in thy relaxation\.
+> 27\. Either it is a well\-arranged universe\[A\] or a chaos huddled
+> together, but still a universe\. But can a certain order subsist in thee,
+> and disorder in the All? And this too when all things are so separated
+> and diffused and sympathetic\.
 > 
 
+
+<details>
+<summary>Translator notes</summary>
+
+> &#32;&#32;&#32;&#32;\[A\] Antoninus here uses the word \[Greek: kosmos\] both in the
+> &#32;&#32;&#32;&#32;sense of the Universe and of Order; and it is difficult to
+> &#32;&#32;&#32;&#32;express his meaning\.
+> 
+
+
+</details>
 
 <sub><a href="https://www.gutenberg.org/ebooks/15877">Source edition</a> · <a href="philosophy/README.md#readings">Reading archive</a></sub>
 
