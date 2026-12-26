@@ -2,26 +2,25 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.27**  
-<sub>George Long translation · 2026-12-25 · <a href="philosophy/readings/reading-063.md" aria-label="Previous reading">←</a> Reading 64 of 437</sub>
+**Marcus Aurelius — Meditations IV.28–29**  
+<sub>George Long translation · 2026-12-26 · <a href="philosophy/readings/reading-064.md" aria-label="Previous reading">←</a> Reading 65 of 437</sub>
 
-> 27\. Either it is a well\-arranged universe\[A\] or a chaos huddled
-> together, but still a universe\. But can a certain order subsist in thee,
-> and disorder in the All? And this too when all things are so separated
-> and diffused and sympathetic\.
+> 28\. A black character, a womanish character, a stubborn character,
+> bestial, childish, animal, stupid, counterfeit, scurrilous, fraudulent,
+> tyrannical\.
+> 
+> 29\. If he is a stranger to the universe who does not know what is in it,
+> no less is he a stranger who does not know what is going on in it\. He is
+> a runaway, who flies from social reason; he is blind, who shuts the eyes
+> of understanding; he is poor, who has need of another, and has not from
+> himself all things which are useful for life\. He is an abscess on the
+> universe who withdraws and separates himself from the reason of our
+> common nature through being displeased with the things which happen, for
+> the same nature produces this, and has produced thee too: he is a piece
+> rent asunder from the state, who tears, his own soul from that of
+> reasonable animals, which is one\.
 > 
 
-
-<details>
-<summary>Translator notes</summary>
-
-> &#32;&#32;&#32;&#32;\[A\] Antoninus here uses the word \[Greek: kosmos\] both in the
-> &#32;&#32;&#32;&#32;sense of the Universe and of Order; and it is difficult to
-> &#32;&#32;&#32;&#32;express his meaning\.
-> 
-
-
-</details>
 
 <sub><a href="https://www.gutenberg.org/ebooks/15877">Source edition</a> · <a href="philosophy/README.md#readings">Reading archive</a></sub>
 
