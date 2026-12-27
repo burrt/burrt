@@ -2,23 +2,13 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.28–29**  
-<sub>George Long translation · 2026-12-26 · <a href="philosophy/readings/reading-064.md" aria-label="Previous reading">←</a> Reading 65 of 437</sub>
+**Marcus Aurelius — Meditations IV.30**  
+<sub>George Long translation · 2026-12-27 · <a href="philosophy/readings/reading-065.md" aria-label="Previous reading">←</a> Reading 66 of 437</sub>
 
-> 28\. A black character, a womanish character, a stubborn character,
-> bestial, childish, animal, stupid, counterfeit, scurrilous, fraudulent,
-> tyrannical\.
-> 
-> 29\. If he is a stranger to the universe who does not know what is in it,
-> no less is he a stranger who does not know what is going on in it\. He is
-> a runaway, who flies from social reason; he is blind, who shuts the eyes
-> of understanding; he is poor, who has need of another, and has not from
-> himself all things which are useful for life\. He is an abscess on the
-> universe who withdraws and separates himself from the reason of our
-> common nature through being displeased with the things which happen, for
-> the same nature produces this, and has produced thee too: he is a piece
-> rent asunder from the state, who tears, his own soul from that of
-> reasonable animals, which is one\.
+> 30\. The one is a philosopher without a tunic, and the other without a
+> book: here is another half naked: Bread I have not, he says, and I abide
+> by reason\-\-and I do not get the means of living out of my learning, \+
+> and I abide \[by my reason\]\.
 > 
 
 
