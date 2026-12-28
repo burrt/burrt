@@ -2,13 +2,13 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.30**  
-<sub>George Long translation · 2026-12-27 · <a href="philosophy/readings/reading-065.md" aria-label="Previous reading">←</a> Reading 66 of 437</sub>
+**Marcus Aurelius — Meditations IV.31**  
+<sub>George Long translation · 2026-12-28 · <a href="philosophy/readings/reading-066.md" aria-label="Previous reading">←</a> Reading 67 of 437</sub>
 
-> 30\. The one is a philosopher without a tunic, and the other without a
-> book: here is another half naked: Bread I have not, he says, and I abide
-> by reason\-\-and I do not get the means of living out of my learning, \+
-> and I abide \[by my reason\]\.
+> 31\. Love the art, poor as it may be, which thou hast learned, and be
+> content with it; and pass through the rest of life like one who has
+> intrusted to the gods with his whole soul all that he has, making
+> thyself neither the tyrant nor the slave of any man\.
 > 
 
 
