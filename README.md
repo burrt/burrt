@@ -2,13 +2,26 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.31**  
-<sub>George Long translation · 2026-12-28 · <a href="philosophy/readings/reading-066.md" aria-label="Previous reading">←</a> Reading 67 of 437</sub>
+**Marcus Aurelius — Meditations IV.32**  
+<sub>George Long translation · 2026-12-29 · <a href="philosophy/readings/reading-067.md" aria-label="Previous reading">←</a> Reading 68 of 437</sub>
 
-> 31\. Love the art, poor as it may be, which thou hast learned, and be
-> content with it; and pass through the rest of life like one who has
-> intrusted to the gods with his whole soul all that he has, making
-> thyself neither the tyrant nor the slave of any man\.
+> 32\. Consider, for example, the times of Vespasian\. Thou wilt see all
+> these things, people marrying, bringing up children, sick, dying,
+> warring, feasting, trafficking, cultivating the ground, flattering,
+> obstinately arrogant, suspecting, plotting, wishing for some to die,
+> grumbling about the present, loving, heaping up treasure, desiring
+> consulship, kingly power\. Well, then, that life of these people no
+> longer exists at all\. Again, remove to the times of Trajan\. Again, all
+> is the same\. Their life too is gone\. In like manner view also the other
+> epochs of time and of whole nations, and see how many after great
+> efforts soon fell and were resolved into the elements\. But chiefly thou
+> shouldst think of those whom thou hast thyself known distracting
+> themselves about idle things, neglecting to do what was in accordance
+> with their proper constitution, and to hold firmly to this and to be
+> content with it\. And herein it is necessary to remember that the
+> attention given to everything has its proper value and proportion\. For
+> thus thou wilt not be dissatisfied, if thou appliest thyself to smaller
+> matters no further than is fit\.
 > 
 
 
