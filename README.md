@@ -2,22 +2,11 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.33**  
-<sub>George Long translation · 2026-12-30 · <a href="philosophy/readings/reading-068.md" aria-label="Previous reading">←</a> Reading 69 of 437</sub>
+**Marcus Aurelius — Meditations IV.34**  
+<sub>George Long translation · 2026-12-31 · <a href="philosophy/readings/reading-069.md" aria-label="Previous reading">←</a> Reading 70 of 437</sub>
 
-> 33\. The words which were formerly familiar are now antiquated: so also
-> the names of those who were famed of old, are now in a manner
-> antiquated, Camillus, Caeso, Volesus, Leonnatus, and a little after also
-> Scipio and Cato, then Augustus, then also Hadrianus and Antoninus\. For
-> all things soon pass away and become a mere tale, and complete oblivion
-> soon buries them\. And I say this of those who have shone in a wondrous
-> way\. For the rest, as soon as they have breathed out their breath they
-> are gone, and no man speaks of them\. And, to conclude the matter, what
-> is even an eternal remembrance? A mere nothing\. What then is that about
-> which we ought to employ our serious pains? This one thing, thoughts
-> just, and acts social, and words which never lie, and a disposition
-> which gladly accepts all that happens, as necessary, as usual, as
-> flowing from a principle and source of the same kind\.
+> 34\. Willingly give thyself up to Clotho \[one of the fates\], allowing her
+> to spin thy thread \+ into whatever things she pleases\.
 > 
 
 
