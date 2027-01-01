@@ -2,11 +2,11 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.34**  
-<sub>George Long translation · 2026-12-31 · <a href="philosophy/readings/reading-069.md" aria-label="Previous reading">←</a> Reading 70 of 437</sub>
+**Marcus Aurelius — Meditations IV.35**  
+<sub>George Long translation · 2027-01-01 · <a href="philosophy/readings/reading-070.md" aria-label="Previous reading">←</a> Reading 71 of 437</sub>
 
-> 34\. Willingly give thyself up to Clotho \[one of the fates\], allowing her
-> to spin thy thread \+ into whatever things she pleases\.
+> 35\. Everything is only for a day, both that which remembers and that
+> which is remembered\.
 > 
 
 
