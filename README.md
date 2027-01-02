@@ -2,11 +2,15 @@
 
 <!-- DAILY-PHILOSOPHY:START -->
 
-**Marcus Aurelius — Meditations IV.35**  
-<sub>George Long translation · 2027-01-01 · <a href="philosophy/readings/reading-070.md" aria-label="Previous reading">←</a> Reading 71 of 437</sub>
+**Marcus Aurelius — Meditations IV.36**  
+<sub>George Long translation · 2027-01-02 · <a href="philosophy/readings/reading-071.md" aria-label="Previous reading">←</a> Reading 72 of 437</sub>
 
-> 35\. Everything is only for a day, both that which remembers and that
-> which is remembered\.
+> 36\. Observe constantly that all things take place by change, and
+> accustom thyself to consider that the nature of the universe loves
+> nothing so much as to change the things which are and to make new things
+> like them\. For everything that exists is in a manner the seed of that
+> which will be\. But thou art thinking only of seeds which are cast into
+> the earth or into a womb: but this is a very vulgar notion\.
 > 
 
 
